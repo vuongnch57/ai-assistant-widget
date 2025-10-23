@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  /* AI Assistant Widget Theme Variables */
+  --widget-primary: #0ea5e9;
+  --widget-primary-hover: #0284c7;
+  --widget-accent: #d946ef;
+  --widget-dark-bg: #1e293b;
+  --widget-dark-bg-light: #334155;
+  --widget-text-primary: #f8fafc;
+  --widget-text-secondary: #cbd5e1;
+  --widget-text-muted: #94a3b8;
+  --widget-border: #475569;
+  --widget-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 10px 10px -5px rgba(0, 0, 0, 0.1);
+  --widget-glow: 0 0 20px rgba(14, 165, 233, 0.3);
+  
+  /* Vibrant Gradient Definitions */
+  --gradient-primary: linear-gradient(135deg, #06b6d4 0%, #0891b2 25%, #0c4a6e 75%, #075985 100%);
+  --gradient-primary-hover: linear-gradient(135deg, #0891b2 0%, #0c4a6e 25%, #075985 75%, #0369a1 100%);
+  --gradient-accent: linear-gradient(135deg, #ec4899 0%, #db2777 25%, #be185d 75%, #9d174d 100%);
+  --gradient-modal: linear-gradient(135deg, #1e293b 0%, #0f172a 50%, #020617 100%);
+  --gradient-modal-light: linear-gradient(135deg, #334155 0%, #1e293b 50%, #0f172a 100%);
+  --gradient-user-message: linear-gradient(135deg, #06b6d4 0%, #0891b2 30%, #0c4a6e 70%, #075985 100%);
+  --gradient-ai-message: linear-gradient(135deg, #475569 0%, #334155 50%, #1e293b 100%);
+  --gradient-button: linear-gradient(135deg, #06b6d4 0%, #0891b2 50%, #0c4a6e 100%);
+  --gradient-button-hover: linear-gradient(135deg, #0891b2 0%, #0c4a6e 50%, #075985 100%);
+  --gradient-cyber: linear-gradient(135deg, #00d4ff 0%, #0099cc 25%, #006699 75%, #003d66 100%);
+  --gradient-cyber-hover: linear-gradient(135deg, #0099cc 0%, #006699 25%, #003d66 75%, #001a33 100%);
+  --gradient-glow: radial-gradient(circle, rgba(6, 182, 212, 0.4) 0%, rgba(8, 145, 178, 0.2) 50%, rgba(12, 74, 110, 0.1) 100%);
+}
+
+/* Ensure widget components always stand out */
+.ai-assistant-widget {
+  position: relative;
+  z-index: 9999;
+}
+
+.ai-assistant-widget * {
+  box-sizing: border-box;
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  :root {
+    --widget-primary: #00b4d8;
+    --widget-text-primary: #ffffff;
+    --widget-dark-bg: #000000;
+    --widget-border: #ffffff;
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  .ai-assistant-widget * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
